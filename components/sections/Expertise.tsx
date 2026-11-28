@@ -9,7 +9,7 @@ export function Expertise() {
         <SectionHeader
           eyebrow="Expertise"
           title="Ce que je sais réellement faire."
-          description="Organisé autour de ce qui sert un produit, pas d'une liste de logos."
+          // description="Organisé autour de ce qui sert un produit, pas d'une liste de logos."
           align="split"
         />
 
