@@ -15,8 +15,8 @@ export const profile = {
   stack: ["React","Next.js", "TypeScript", "Laravel", "Tailwind CSS"],
 
   resume: {
-    url: "/cv/Mamadou_Sarr_CV.pdf",
-    filename: "Mamadou_Sarr_CV.pdf",
+    url: "/cv/CV_Mamadou_Sarr.pdf",
+    filename: "CV_Mamadou_Sarr.pdf",
   },
 
   hero: {
