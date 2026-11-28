@@ -19,7 +19,7 @@ export function About() {
           <Reveal delay={80} className="mt-10">
             <div className="relative aspect-[4/5] w-full max-w-xs overflow-hidden border border-line bg-paper-elevated">
               <Image
-                src="/images/projects/sarr/sarr_portfolio_portrait.png"
+                src="/images/projects/sarr/img sarr.png"
                 alt={`Portrait de ${profile.name}, ${profile.role}.`}
                 fill
                 sizes="(min-width: 1024px) 320px, 60vw"
